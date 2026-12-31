@@ -1,1 +1,16 @@
 tes
+
+GitHub Command
+git pull : Mengambil perubahan terbaru dari GitHub. Semisal kerja bareng temen, untuk ngambil yang dikerjakan teman kita pakai.
+
+
+git add : Menambahkan file ke stage. Memilih file yang mau dipush.
+git commit : Menambahkan pesan tentang perubahan yang dilakukan, juga berfungsi sebagai penanda.
+git push : Mengupload perubahan dari file lokal ke GitHub.
+
+Contoh Penggunaan
+
+git add [nama file 1] [nama file 2]
+git add . : Untuk menambahkan semua perubahan ke stage.
+
+git commit -m "Second Upload" : -m untuk menambahkna message.
